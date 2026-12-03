@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "repository": "infohiperkala-jpg/digibile",
+  "note": "The two uploaded SQL Server backup ZIPs are not stored in this GitHub repository. These entries document the locally inspected source archives only. No MySQL conversion of these backups has been performed.",
+  "sources": [
+    {
+      "file": "vamcityc_vamcity_2026-12-02_23-57-53.zip",
+      "zip_size_bytes": 65628020,
+      "extracted_payload_size_bytes": 361881088,
+      "extracted_payload_sha256": "88eba861588086e6b82cd6e9852ba7df8d18336c410e0a95a3584ab970997f51",
+      "payload_signature_hex": "5441504500000300",
+      "payload_signature_ascii": "TAPE"
+    },
+    {
+      "file": "vamcityc_transferDb_2026-12-02_23-57-46.zip",
+      "zip_size_bytes": 371829,
+      "extracted_payload_size_bytes": 4289024,
+      "extracted_payload_sha256": "c8476b9c1b9d29e707ece4b69d611758072764c2c6ed333ffb70e92e5a3b768f",
+      "payload_signature_hex": "5441504500000300",
+      "payload_signature_ascii": "TAPE"
+    }
+  ],
+  "existing_mysql_dump": {
+    "path": "../digibile_maindb.sql",
+    "size_bytes": 24456516,
+    "status": "pre-existing MySQL/phpMyAdmin dump; not generated from the two uploaded SQL Server backups"
+  },
+  "conversion_status": "not_converted"
+}
